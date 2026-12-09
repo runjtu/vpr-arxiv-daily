@@ -1,7 +1,7 @@
 # TODO: add papers by configuration file
 base_url: "https://arxiv.paperswithcode.com/api/v0/papers/"
 user_name: "runjtu"
-repo_name: "vpr-arxiv-daily"
+repo_name: "spatial-ai-arxiv-daily"
 show_authors: True
 show_links: True
 show_badge: True
@@ -12,7 +12,7 @@ publish_gitpage: False
 publish_wechat: False #
 
 # file paths
-json_readme_path: './docs/vpr-arxiv-daily.json'
+json_readme_path: './docs/spatial-ai-arxiv-daily.json'
 
 md_readme_path: 'README.md'
 
@@ -24,5 +24,5 @@ keywords:
         filters: ["Vision Language Navigation",  
                   "Large Scale NeRF", 
                   "Scene Understanding",
-                  "Geo Localization","GS SLAM", "CSLAM", "Crowd-Sourced Mapping", "Loop Closure Detection", "Re-Localization", "LiDAR Place Recognition", "Range Sensor Recognition", "Structure from Motion", "Visual Place Recognition", "VLAD","image retrieval"]
+                  "Geo Localization","GS SLAM", "CSLAM", "Crowd-Sourced Mapping", "Loop Closure Detection", "Re-Localization", "LiDAR Place Recognition", "Range Sensor Recognition", "Structure from Motion", "Visual Place Recognition", "VLAD","image retrieval", "vggt", "Feed-forward reconstruction"]
 

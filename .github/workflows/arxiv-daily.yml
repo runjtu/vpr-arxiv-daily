@@ -49,14 +49,14 @@ jobs:
         run: |
           python daily_arxiv.py
           
-      - name: Push new vpr-arxiv-daily.md
+      - name: Push new spatial-ai-arxiv-daily.md
         #env:
            #DASHSCOPE_API_KEY: ${{ secrets.QWEN_API_KEY }}
         uses: github-actions-x/commit@v2.9
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           commit-message: "Github Action Automatic Update Interested Arxiv Papers"
-          files: README.md docs/vpr-arxiv-daily.json
+          files: README.md docs/spatial-ai-arxiv-daily.json
           rebase: 'true'
           name: ${{ env.GITHUB_USER_NAME }}
           email: ${{ env.GITHUB_USER_EMAIL }}

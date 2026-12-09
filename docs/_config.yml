@@ -3,8 +3,8 @@ description: Automatically update interested arXiv papers daily using Github Act
 show_downloads: true
 
 github:
-  zip_url: https://github.com/runjtu/vpr-arxiv-daily
-  another_url: https://github.com/runjtu/vpr-arxiv-daily
+  zip_url: https://github.com/runjtu/spatial-ai-arxiv-daily
+  another_url: https://github.com/runjtu/spatial-ai-arxiv-daily
 
 ## add remote theme
 remote_theme: jekyll/minima@v2.5.1
